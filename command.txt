@@ -1,8 +1,10 @@
-# one time each project to start
+# 1. one time each project to start
 git init
-
+# 2. evry time to add
 git add .
+# 3. evry time you commit
 git commit -m "first commit"
+
 git branch -M main
 git remote add origin https://github.com/sajid-07321/my-website.git
 git push -u origin main
