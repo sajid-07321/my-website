@@ -1,0 +1,45 @@
+body {
+            background-color: lightblue;
+            text-align: center;
+            padding: 20px;
+            
+            h2 {
+                color: rgb(157, 93, 240);
+            }
+
+            h3 {
+                color: rgb(50, 125, 128);
+            }
+
+            input[type="text"] {
+                padding: 5px;
+                margin: 5px;
+                border-radius: 10px;
+                border: 1px solid #ccc;
+                text-align: center;
+                
+                
+            }
+
+            select {
+                padding: 5px;
+                margin: 5px;
+                border-radius: 10px;
+                border: 1px solid #ccc;
+                text-align: center;
+                color: black;
+                
+            }
+
+            button {
+                padding: 5px 5px;
+                margin: 5px;
+                border-radius: 15px;
+                border: 0px;
+                background-color: #48a5e4;
+                color: white;
+            
+                
+            }
+        }
+    
